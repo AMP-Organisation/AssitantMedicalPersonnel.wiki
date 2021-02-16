@@ -1,4 +1,5 @@
 Welcome to the AssitantMedicalPersonnel wiki!
 
 - [Introduction](https://github.com/Unknow46/AssitantMedicalPersonnel/wiki/Introduction)
-- [technical details](https://github.com/Unknow46/AssitantMedicalPersonnel/wiki/tech-details)
+- [Informations Générales sur notre projet](https://github.com/Unknow46/AssitantMedicalPersonnel/wiki/Informations-Générales-sur-le-projet)
+- [Détails Techniques](https://github.com/Unknow46/AssitantMedicalPersonnel/wiki/tech-details)
