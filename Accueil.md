@@ -1,6 +1,7 @@
 Bienvenu sur le wiki du projet Assistant Médical Personnel ! 😄 
 
 Vous pourrez trouver les différents informations techniques et non technique sur ce projet.
+Ce wiki évoluera tout le long de l'avancement de notre projet, mais vous pouvez déjà trouver les principales et premières informations ici.
 
 - [Introduction](https://github.com/Unknow46/AssitantMedicalPersonnel/wiki/Introduction)
 - [Informations Générales sur notre projet](https://github.com/Unknow46/AssitantMedicalPersonnel/wiki/Informations-Générales-sur-le-projet)
