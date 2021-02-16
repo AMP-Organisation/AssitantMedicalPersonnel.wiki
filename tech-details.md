@@ -14,8 +14,17 @@ Pour le front mobile, nous avons choisi d'utiliser le framework Flutter, car cel
   - il est moderne : Flutter est un framework récent qui fonctionne sur des base de bas niveau sur chacune des plateforme cible, et qui le rend très performant sur les deux plateformes 
    
 - pour le front web
-Pour le front Web nous avons choisi d'utiliser le framework Vue JS, car celui ci 
+Pour le front Web nous avons choisi d'utiliser le framework Vue JS, car il est simple et léger a mettre en place.
+
 - pour le back
+
+# Outils d'aides au développement
+
+Pour ce projet nous avons choisi d'utiliser différents outils qui nous permettent de rendre le developpement plus efficace, avec un suivi régulier.
+* brouillon *
+- pour flutter : test avec 
+- pour vue js : test avec 
+- 
 
 # Technical details
 
