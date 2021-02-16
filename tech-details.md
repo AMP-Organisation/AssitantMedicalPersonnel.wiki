@@ -17,6 +17,7 @@ Pour le front mobile, nous avons choisi d'utiliser le framework Flutter, car cel
 Pour le front Web nous avons choisi d'utiliser le framework Vue JS, car il est simple et léger a mettre en place.
 
 - pour le back
+Pour le moment, nous comptons utiliser python (fast api) pour coder et développer la partie back end/API de notre application.
 
 # Outils d'aides au développement
 
